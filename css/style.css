@@ -1,0 +1,75 @@
+/* ---------- Page basics ---------- */
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    background: radial-gradient(ellipse at top, #16304a 0%, #0d1a26 60%, #070e16 100%);
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+/* ---------- Centered content ---------- */
+.content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: min(90vw, 680px);
+    padding: 24px;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.4);
+    border-radius: 10px;
+}
+
+.content h1 {
+    margin: 0 0 0.4em;
+    font-size: clamp(1.6rem, 5.5vw, 2.6rem);
+    line-height: 1.25;
+}
+
+.content p {
+    font-size: 1.2em;
+}
+
+.content .wishes {
+    font-size: 1.3em;
+    color: #f6d68c;
+}
+
+.content a {
+    color: #f6d68c;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+
+.content a:hover,
+.content a:focus-visible {
+    color: #ffffff;
+}
+
+/* ---------- Snow layer ---------- */
+#snow {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;          /* always on top of the content */
+    pointer-events: none;   /* clicks pass through the snowflakes */
+    overflow: hidden;
+}
+
+/* A single snowflake (class is added by JavaScript) */
+.snowflake {
+    position: absolute;
+    top: 0;
+    left: 0;
+    user-select: none;
+    will-change: transform;
+    filter: drop-shadow(0 0 2px rgba(255, 255, 255, 0.5)); /* soft glow */
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+        Christmas Snowflake Demo
+        Original by Oneak 2026 – Realm Madness
+        https://realmmadness.blogspot.com
+        License: CC BY 4.0 – Credit required: "Created by Oneak"
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas Snowflakes</title>
+    <meta name="description" content="Christmas snowfall animation in plain JavaScript, with a step-by-step tutorial.">
+
+    <!-- Open Graph: shown when the page is shared (Discord, Facebook, etc.) -->
+    <meta property="og:title" content="Christmas Snowflakes – JavaScript tutorial">
+    <meta property="og:description" content="Falling Christmas emoji with wind and rotation, in plain JavaScript.">
+    <meta property="og:image" content="https://oneak.github.io/Snowflakes-JS/images/preview.png">
+
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Snow layer: JavaScript adds the snowflakes here -->
+    <div id="snow" aria-hidden="true"></div>
+
+    <main class="content">
+        <!-- The year is filled in by js/greeting.js (it always shows next year) -->
+        <h1>🎄 Merry Christmas and Happy New Year <span id="next-year">2027</span>! 🎁</h1>
+        <p class="wishes">Warm wishes from <a href="https://realmmadness.itch.io/" target="_blank" rel="noopener">Realm Madness</a></p>
+        <p>This is a demo of a <strong>snowflake system</strong> made with plain JavaScript.</p>
+        <p>Classic Christmas emoji drift gracefully down the screen.</p>
+        <p>Used here: ❅ ❆ 🎄 🎁 🌟 🎅</p>
+    </main>
+
+    <script src="js/greeting.js"></script>
+    <script src="js/snowflakes.js"></script>
+</body>
+</html>
