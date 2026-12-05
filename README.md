@@ -11,7 +11,7 @@ A lightweight snowfall animation where Christmas emoji (❅ ❆ 🎄 🎁 🌟 �
 ## Project structure
 
 ```
-Snowflakes/
+Snowflakes-JS/
 ├── index.html          ← page structure
 ├── css/
 │   └── style.css       ← styling
@@ -20,9 +20,10 @@ Snowflakes/
 │   └── snowflakes.js   ← the snow animation
 ├── images/
 │   ├── preview.png     ← 1200×630 header image
-│   ├── favicon.svg
-│   └── apple-touch-icon.png
-├── favicon.ico
+│   ├── favicon.ico / .svg / -16x16 / -32x32 (.png)
+│   ├── apple-touch-icon.png
+│   ├── android-chrome-192x192.png / 512x512.png
+│   └── site.webmanifest
 └── README.md
 ```
 
@@ -172,7 +173,7 @@ The header image `images/preview.png` is 1200×630 px, the right size for the RE
 
 ## License and credits
 
-Original demo: **Created by Oneak** – Realm Madness, 2025
+Original demo: **Created by Oneak** – Realm Madness, 2026
 https://realmmadness.blogspot.com
 
 License: [Creative Commons Attribution 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Free for personal and commercial use as long as you credit the author ("Created by Oneak"). You may modify and share it.
