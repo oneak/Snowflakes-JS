@@ -162,15 +162,6 @@ document.addEventListener('visibilitychange', ...)
 - Raise `maxFlakes` to 80 for a snowstorm.
 - Raise `windStrength` to 2 for a stronger wind.
 
-## Publish on GitHub Pages
-
-1. Create a new repository on GitHub and upload all the files, keeping the folder structure.
-2. Go to **Settings → Pages**.
-3. Choose **Source: Deploy from a branch**, branch `main`, folder `/ (root)`.
-4. Save. After a moment the site is live at `https://oneak.github.io/Snowflakes-JS/`.
-
-The header image `images/preview.png` is 1200×630 px, the right size for the README banner and for link previews (Open Graph).
-
 ## License and credits
 
 Original demo: **Created by Oneak** – Realm Madness, 2026
